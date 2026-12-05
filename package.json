@@ -1,0 +1,12 @@
+{
+  "name": "sipma-ai-service",
+  "version": "1.0.0",
+  "description": "SIPMA AI Chatbot Service powered by Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["sipma", "ai", "chatbot", "nodejs", "gemini"],
+  "author": "SIPMA Team",
+  "license": "ISC"
+}
